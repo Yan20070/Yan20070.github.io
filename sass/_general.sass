@@ -1,0 +1,463 @@
+header 
+	position: relative 
+	height: 50px 
+
+nav 
+	position: fixed 
+	width: 100% 
+	height: 50px 
+	z-index: 2 
+	background: #212121 
+
+.hamburger
+	display: none
+
+.menu 
+	display: flex 
+	justify-content: space-between 
+	padding: 13px 70px 
+	margin: 0px 
+	list-style-type: none 
+	&_link 
+		color: #FFFFFF 
+		font-size: 15px 
+		font-weight: 300 
+		&:hover
+			color: #FFFFFF 
+			text-decoration: none
+			-webkit-text-stroke: 0.3px #FFFFFF
+	&_item 
+		border-right: 2px dotted black 
+		padding-right: 30.5px 
+		&:last-child
+			border-right: none
+			padding-right: 0
+
+.subheader 
+	position: absolute 
+	width: 100% 
+	height: 84px 
+	background-color: rgba(0, 0, 0, 0.6) 
+	top: 50px 
+	&_logo 
+		display: block 
+		max-width: 100% 
+		margin-top: 16px 
+	&_official 
+		margin-top: 3px 
+		font-weight: 100 
+		font-size: 13px 
+		opacity: 0.5 
+		color: #FFFFFF 
+	&_coll 
+		font-weight: 300 
+		margin-top: 21px 
+		line-height: 16px 
+		font-size: 12px 
+		color: #FFFFFF 
+		opacity: 0.5 
+		text-align: right 
+	&_phone 
+		display: block 
+		margin-top: 8px 
+		line-height: 15px 
+		font-weight: 400 
+		font-size: 22px 
+		color: #FFFFFF 
+		text-align: right 
+		text-decoration: none
+		&:hover
+			color: #FFFFFF 
+			text-decoration: none
+			-webkit-text-stroke: 0.3px #FFFFFF
+
+
+.subheader_btn, .promo_btn 
+	margin-top: 19px 
+	width: 172px 
+	height: 46px 
+	border-radius: 4px 
+	background: linear-gradient(0deg, #1EACC7 0%, #4CE2FF 100%) 
+	border: none 
+	box-shadow: inset 0px -4px 0px rgba(0, 0, 0, 0.12), 0 0 0 3px rgba(0, 0, 0, 0.07) 
+	text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.21) 
+	font-weight: 400 
+	font-size: 14px 
+	text-transform: uppercase 
+	color: #FFFFFF 
+	&:hover
+		background: linear-gradient(0deg, #198DA4 0%, #32DEFF 100%)
+
+.promo 
+	min-height: 800px 
+	background: url('../img/bg/uber_bg.jpg') center center/cover no-repeat 
+	padding: 151px 0 186px 0 
+	&_header 
+		font-weight: 900 
+		font-size: 60px 
+		color: #FFFFFF 
+		line-height: 45px 
+		margin: 0 
+		text-align: center 
+	.promo_descr1 
+		margin-top: 34px 
+	&_btn 
+		display: block 
+		margin: 0 auto 
+		width: 259px 
+		height: 63px 
+		font-size: 18px 
+		margin-top: 115px 
+.promo_subheader 
+	color: #FFFFFF 
+	font-size: 36px 
+	font-weight: 700 
+	line-height: 27px 
+	margin: 0 
+	margin-top: 22px 
+	text-align: center 
+.promo .promo_descr, .promo_descr1 
+	font-weight: 400 
+	font-size: 18px 
+	line-height: 24px 
+	color: #FFFFFF 
+	text-align: center 
+	margin-top: 30px 
+
+.reasons 
+	min-height: 900px 
+	padding: 71px 0 65px 0 
+	&_item 
+		display: flex 
+		align-items: center 
+		justify-content: center 
+		margin-top: 35px 
+		.circle 
+			display: flex 
+			justify-content: center 
+			align-items: center 
+			margin-right: 26px 
+			width: 113px 
+			height: 113px 
+			border-radius: 100% 
+			background-color: $cyan 
+	&_descr 
+		text-align: justify 
+		align-self: flex-start 
+		width: 341px 
+	&_title 
+		font-weight: 400 
+		font-size: 17px 
+		line-height: 21px 
+		color: $cyan
+	&_text 
+		font-style: normal 
+		font-weight: 300 
+		font-size: 15px 
+		line-height: 21px 
+
+.label, .label_opportunities, .label_auto, .label_world
+	display: block 
+	margin: 0 auto 
+	width: 112px 
+	height: 24px 
+	background: #000000 
+	border: none 
+	font-weight: 400 
+	font-size: 11px 
+	color: #FFFFFF 
+	text-transform: uppercase 
+	text-align: center
+	line-height: 22.5px	
+
+.label_opportunities
+	line-height: 24.5px
+
+.subtitle
+	margin-top: 4px
+	font-weight: 400
+	font-size: 17px
+	text-align: center
+	color: #222222
+	line-height: 21px
+
+.title 
+	margin-top: 33px 
+	margin-bottom: 0 
+	font-weight: 700 
+	font-size: 38px 
+	color: #222222 
+	text-transform: uppercase 
+	line-height: 48px 
+	text-align: center 
+
+.mobile
+	min-height: 864px
+	padding: 48px 0 80px 0
+	background: url('../img/bg/mobile_bg.jpg') center center/cover no-repeat 
+	.row
+		margin-top: 30px
+	&_item
+		position: relative
+		width: 320px
+		height: 280px
+		margin: 0 auto
+		margin-bottom: 19px
+		padding-top: 82.5px
+		&_1
+			background: url('../img/application/1.jpg') center center/cover no-repeat 
+		&_2
+			background: url('../img/application/2.jpg') center center/cover no-repeat 
+		&_3
+			background: url('../img/application/3.jpg') center center/cover no-repeat 
+		&_4
+			background: url('../img/application/4.jpg') center center/cover no-repeat 
+		&_5
+			background: url('../img/application/5.jpg') center center/cover no-repeat 
+		&_6
+			background: url('../img/application/6.jpg') center center/cover no-repeat 
+		&_subtitle
+			font-weight: 400
+			font-size: 24px
+			line-height: 31px
+			text-transform: uppercase
+			text-align: center
+			color: #FFFFFF
+		&_plus
+			display: flex
+			justify-content: center
+			align-items: center
+			position: absolute
+			bottom: 35px
+			left: 50%
+			transform: translate(-50%)
+			width: 29px
+			height: 29px
+			background: #000000
+			margin: 0 auto
+			border-radius: 100%
+			cursor: pointer
+			&:before
+				content: ''
+				display: block
+				width: 14px
+				height: 2px
+				border-radius: 1px
+				background-color: $cyan
+				transition: 0.2s 
+			&:after
+				content: ''
+				position: absolute
+				display: block
+				width: 2px
+				height: 14px
+				border-radius: 1px
+				background-color: $cyan
+				transition: 0.2s
+			&:hover
+				&:before
+					width: 16px
+					height: 4px
+					border-radius: 2px
+				&:after	
+					width: 4px
+					height: 16px
+					border-radius: 2px
+					
+.auto
+	min-height: 896px
+	padding: 56px 0 138px 0
+	background: url('../img/bg/car_bg.jpg') center center/cover no-repeat 
+	.label_auto
+			background: #FFFFFF
+			color: #000
+			line-height: 24.5px
+	.title.car
+		color: #FFFFFF
+	.subtitle.car
+		color: #FFFFFF
+	&_img
+		display: block
+		margin: 0 auto
+		margin-top: 47px
+	&_text
+		font-weight: 300
+		font-size: 17px
+		line-height: 24px
+		text-align: center
+
+.require
+	padding: 68px 0 68px 0
+	&_block
+		margin: 33px 0
+		&_nmb
+			margin-bottom: 21px
+	&_title
+		font-weight: 400
+		font-size: 22px
+		line-height: 50px
+		color: #1CA8C3
+	&_list
+		list-style-type: none
+		padding-left: 50px
+		li
+			position: relative
+			font-weight: 300
+			font-size: 17px
+			line-height: 29px
+			color: #222222
+			&:before
+				content: ''
+				display: block
+				position: absolute
+				left: -32px
+				top: 5px
+				width: 21px
+				height: 20px
+				background: url(../icon/check_blue.png) center center/cover no-repeat 
+	&_descr
+		font-weight: 300
+		font-size: 17px
+		line-height: 24px
+		color: #1CA8C3
+		margin-top: -3px
+	.warning
+		.require_title
+			color: #FF5656
+		.require_list
+			li
+				&:before
+					background: url(../icon/check_red.png) center center/cover no-repeat 
+	.left
+		padding-left: 9px
+
+.world
+	position: relative
+	min-height: 717px
+	padding: 49px 0 49px 0
+	background: url(../img/bg/backround.jpg) center center/cover no-repeat
+	.label_world
+		background: #FFFFFF
+		color: #000
+		width: 76px
+		line-height: 24.5px
+	&_title
+		color: #ffffff
+		margin-top: 27px
+	&_subtitle
+		color: #ffffff
+	&_link
+		position: absolute
+		bottom: 49px
+		left: 50%
+		transform: translate(-50%)
+		a
+			text-transform: uppercase
+			text-decoration: none
+			color: #1FBAD6
+			font-weight: 400
+			font-size: 15px
+			&:hover
+				-webkit-text-stroke: 0.4px #1FBAD6
+
+footer
+	position: relative
+	padding: 14px 23px 39px
+	a
+		&:hover
+			text-decoration: none
+	&:before
+		content: ''
+		display: block
+		width: 299px
+		height: 4px
+		background: #1FBAD6
+		margin: 0 auto
+	&:after
+		content: ''
+		display: block
+		position: absolute
+		background-color: rgb(7, 7, 22)
+		height: 8px
+		width: 100%
+		bottom: 0
+		left: 50%
+		transform: translateX(-50%)
+
+.footer
+	&_wrapper
+		display: flex
+		justify-content: space-between
+		align-items: flex-start
+		padding-top: 25px
+	&_wrapper > div
+		width: 33%
+		&:nth-child(3)
+			display: flex
+			justify-content: flex-end
+	&_social
+		width: 153px
+		display: flex
+		justify-content: space-between
+		&_item
+			display: flex
+			justify-content: center
+			align-items: center
+			width: 32px
+			height: 32px
+			background-color: #070716
+			border-radius: 100%
+			transition: transform 0.2s ease
+			&:hover 
+				transform: scale(1.1)
+			i
+				color: #ffffff
+	&_links
+		margin: 0 auto
+		width: 364px
+		&_main
+			display: flex
+			justify-content: space-between
+			padding: 0 10px
+			a
+				font-weight: 300
+				font-size: 15px
+				text-transform: uppercase
+				color: #070716
+				&:hover
+					-webkit-text-stroke: 0.3px #070716
+		&_sub
+			display: flex
+			justify-content: space-between
+			margin-top: 7.5px
+			a
+				font-weight: 300
+				font-size: 11px
+				text-transform: uppercase
+				color: #999999
+				&:hover
+					-webkit-text-stroke: 0.3px #999999
+		&_lang
+			display: block
+			font-weight: 400
+			margin-top: 14.5px
+			font-size: 11px
+			text-transform: uppercase
+			color: #1FBAD6
+			text-align: center
+			&:hover
+				color: #1FBAD6
+				-webkit-text-stroke: 0.3px#1FBAD6
+	&_mobile
+		a
+			margin-right: 3px
+			transition: transform 0.2s ease
+			img
+				transition: transform 0.2s ease
+				&:hover 
+					transform: scale(1.05)
+		.m
+			margin-right: 0px
+
+.xs-visible
+	display: none
