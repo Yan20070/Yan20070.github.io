@@ -22,10 +22,18 @@ nav
 		color: #FFFFFF 
 		font-size: 15px 
 		font-weight: 300 
-		&:hover
+		text-decoration: none
+		&:visited,
+		&:active,
+		&:focus
+			-webkit-text-stroke: 0.3px #FFFFFF
 			color: #FFFFFF 
 			text-decoration: none
-			-webkit-text-stroke: 0.3px #FFFFFF
+		@media (hover: hover)
+			&:hover
+				color: #FFFFFF 
+				text-decoration: none
+				-webkit-text-stroke: 0.3px #FFFFFF
 	&_item 
 		border-right: 2px dotted black 
 		padding-right: 30.5px 
@@ -66,11 +74,17 @@ nav
 		color: #FFFFFF 
 		text-align: right 
 		text-decoration: none
-		&:hover
+			
+		&:visited,
+		&:active,
+		&:focus	
 			color: #FFFFFF 
 			text-decoration: none
-			-webkit-text-stroke: 0.3px #FFFFFF
-
+		@media (hover: hover)
+			&:hover
+				color: #FFFFFF 
+				text-decoration: none
+				-webkit-text-stroke: 0.3px #FFFFFF
 
 .subheader_btn, .promo_btn 
 	margin-top: 19px 
@@ -85,8 +99,9 @@ nav
 	font-size: 14px 
 	text-transform: uppercase 
 	color: #FFFFFF 
-	&:hover
-		background: linear-gradient(0deg, #198DA4 0%, #32DEFF 100%)
+	@media (hover: hover)
+		&:hover
+			background: linear-gradient(0deg, #198DA4 0%, #32DEFF 100%)
 
 .promo 
 	min-height: 800px 
@@ -254,15 +269,16 @@ nav
 				border-radius: 1px
 				background-color: $cyan
 				transition: 0.2s
-			&:hover
-				&:before
-					width: 16px
-					height: 4px
-					border-radius: 2px
-				&:after	
-					width: 4px
-					height: 16px
-					border-radius: 2px
+			@media (hover: hover)
+				&:hover
+					&:before
+						width: 16px
+						height: 4px
+						border-radius: 2px
+					&:after	
+						width: 4px
+						height: 16px
+						border-radius: 2px
 					
 .auto
 	min-height: 896px
@@ -357,8 +373,9 @@ nav
 			color: #1FBAD6
 			font-weight: 400
 			font-size: 15px
-			&:hover
-				-webkit-text-stroke: 0.4px #1FBAD6
+			@media (hover: hover)
+				&:hover
+					-webkit-text-stroke: 0.4px #1FBAD6
 
 footer
 	position: relative
@@ -408,8 +425,9 @@ footer
 			background-color: #070716
 			border-radius: 100%
 			transition: transform 0.2s ease
-			&:hover 
-				transform: scale(1.1)
+			@media (hover: hover)
+				&:hover 
+					transform: scale(1.1)
 			i
 				color: #ffffff
 	&_links
@@ -424,8 +442,9 @@ footer
 				font-size: 15px
 				text-transform: uppercase
 				color: #070716
-				&:hover
-					-webkit-text-stroke: 0.3px #070716
+				@media (hover: hover)
+					&:hover
+						-webkit-text-stroke: 0.3px #070716
 		&_sub
 			display: flex
 			justify-content: space-between
@@ -435,8 +454,9 @@ footer
 				font-size: 11px
 				text-transform: uppercase
 				color: #999999
-				&:hover
-					-webkit-text-stroke: 0.3px #999999
+				@media (hover: hover)
+					&:hover
+						-webkit-text-stroke: 0.3px #999999
 		&_lang
 			display: block
 			font-weight: 400
@@ -445,17 +465,21 @@ footer
 			text-transform: uppercase
 			color: #1FBAD6
 			text-align: center
-			&:hover
+			&:visited
 				color: #1FBAD6
-				-webkit-text-stroke: 0.3px#1FBAD6
+			@media (hover: hover)
+				&:hover
+					color: #1FBAD6
+					-webkit-text-stroke: 0.3px #1FBAD6
 	&_mobile
 		a
 			margin-right: 3px
 			transition: transform 0.2s ease
 			img
 				transition: transform 0.2s ease
-				&:hover 
-					transform: scale(1.05)
+				@media (hover: hover)
+					&:hover 
+						transform: scale(1.05)
 		.m
 			margin-right: 0px
 
